@@ -59,15 +59,15 @@ swiggy-sales-analysis/
 
 ### Daily Revenue Trend
 
-![Daily Revenue Trend](images/Daily_Revenue_Trend.png)
+![Daily Revenue Trend](Images/Daily_Revenue_Trend.png)
 
 ### Monthly Revenue Trend
 
-![Monthly Revenue Trend](images/Monthly_Revenue_Trend.png)
+![Monthly Revenue Trend](Images/Monthly_Revenue_Trend.png)
 
 ### Revenue by State
 
-![Revenue by State](images/Revenue_By_State.png)
+![Revenue by State](Images/Revenue_By_State.png)
 
 ---
 
